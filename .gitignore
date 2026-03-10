@@ -1,0 +1,13 @@
+__pycache__/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Filtering out synthetic data results
+results/*Sync_*
+results/*Lead_*
+results/*Strong_*
