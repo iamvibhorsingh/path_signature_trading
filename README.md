@@ -2,7 +2,7 @@
 
 Can the *shape* of how two prices move together tell us something a simple statistic can't?
 
-This is an experiment. It takes a well-known trading strategy — pairs trading — and asks whether an idea from pure math (the **Lévy area**, from path signature theory) can make it smarter. The results are promising but not conclusive, which is the honest finding.
+This is an experiment. It takes a well-known trading strategy — pairs trading — and asks whether an idea from pure math (the **Lévy area**, from path signature theory) can make it smarter.
 
 ## What Is Pairs Trading?
 
